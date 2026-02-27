@@ -1,0 +1,33 @@
+{
+  "version": "1.0",
+  "tasks": [
+    {
+      "id": "task-001",
+      "title": "Install Tailscale",
+      "status": "pending",
+      "priority": "high",
+      "project": "workspace-setup",
+      "created": "2026-02-26",
+      "notes": "Download from tailscale.com/download/windows. Run tailscale up after install."
+    },
+    {
+      "id": "task-002",
+      "title": "Fill in USER.md profile",
+      "status": "pending",
+      "priority": "medium",
+      "project": "workspace-setup",
+      "created": "2026-02-26",
+      "notes": "Add languages, tools, work style, preferences"
+    },
+    {
+      "id": "task-003",
+      "title": "Configure Clawdbot gateway",
+      "status": "pending",
+      "priority": "high",
+      "project": "workspace-setup",
+      "created": "2026-02-26",
+      "notes": "Requires Tailscale first. Bind to 127.0.0.1:18789."
+    }
+  ],
+  "completed": []
+}
